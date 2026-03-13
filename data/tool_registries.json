@@ -1,0 +1,375 @@
+{
+  "meta": {
+    "description": "MCP tool registries for four platforms used in ToolPortBench evaluation",
+    "tool_counts": {
+      "github": 21,
+      "notion": 22,
+      "slack": 15,
+      "google-workspace": 30
+    },
+    "total_tools": 88,
+    "source": "Official MCP server implementations as of January 2026"
+  },
+  "platforms": {
+    "github": [
+      {
+        "name": "search_repositories",
+        "description": "Search for GitHub repositories by name, description, readme, or topics"
+      },
+      {
+        "name": "get_repository",
+        "description": "Retrieve detailed information about a specific GitHub repository"
+      },
+      {
+        "name": "search_issues",
+        "description": "Search for issues in GitHub repositories using issues search syntax"
+      },
+      {
+        "name": "search_pull_requests",
+        "description": "Search for pull requests in GitHub repositories using issues search syntax"
+      },
+      {
+        "name": "create_issue",
+        "description": "Create a new issue in a GitHub repository"
+      },
+      {
+        "name": "get_issue",
+        "description": "Get details of a specific issue in a GitHub repository"
+      },
+      {
+        "name": "update_issue",
+        "description": "Update an existing issue in a GitHub repository"
+      },
+      {
+        "name": "add_issue_comment",
+        "description": "Add a comment to a specific issue"
+      },
+      {
+        "name": "create_pull_request",
+        "description": "Create a new pull request in a GitHub repository"
+      },
+      {
+        "name": "get_pull_request",
+        "description": "Get details of a specific pull request"
+      },
+      {
+        "name": "list_pull_request_files",
+        "description": "List files changed in a pull request"
+      },
+      {
+        "name": "update_pull_request",
+        "description": "Update an existing pull request in a GitHub repository"
+      },
+      {
+        "name": "create_pull_request_review",
+        "description": "Create a review on a pull request"
+      },
+      {
+        "name": "merge_pull_request",
+        "description": "Merge a pull request"
+      },
+      {
+        "name": "get_pull_request_diff",
+        "description": "Get the diff of a pull request"
+      },
+      {
+        "name": "get_file_contents",
+        "description": "Get the contents of a file or directory from a GitHub repository"
+      },
+      {
+        "name": "push_files",
+        "description": "Push multiple files to a GitHub repository in a single commit"
+      },
+      {
+        "name": "search_code",
+        "description": "Search for code in GitHub repositories"
+      },
+      {
+        "name": "list_commits",
+        "description": "Get list of commits of a branch in a GitHub repository"
+      },
+      {
+        "name": "list_branches",
+        "description": "List branches in a GitHub repository"
+      },
+      {
+        "name": "get_me",
+        "description": "Get details of the authenticated GitHub user"
+      }
+    ],
+    "notion": [
+      {
+        "name": "search",
+        "description": "Search for pages, databases, and other content in Notion"
+      },
+      {
+        "name": "create_page",
+        "description": "Create a new page in Notion with optional content blocks"
+      },
+      {
+        "name": "get_page",
+        "description": "Retrieve a page and its properties from Notion"
+      },
+      {
+        "name": "update_page",
+        "description": "Update the properties of a Notion page"
+      },
+      {
+        "name": "archive_page",
+        "description": "Archive (soft-delete) a Notion page"
+      },
+      {
+        "name": "create_database",
+        "description": "Create a new database in Notion with defined properties"
+      },
+      {
+        "name": "query_database",
+        "description": "Query a Notion database with optional filters and sorts"
+      },
+      {
+        "name": "get_database",
+        "description": "Retrieve a database and its schema from Notion"
+      },
+      {
+        "name": "update_database",
+        "description": "Update the properties/schema of a Notion database"
+      },
+      {
+        "name": "create_comment",
+        "description": "Add a comment to a Notion page or discussion thread"
+      },
+      {
+        "name": "list_comments",
+        "description": "List all comments on a Notion page"
+      },
+      {
+        "name": "get_block",
+        "description": "Retrieve a specific block from a Notion page"
+      },
+      {
+        "name": "retrieve_block_children",
+        "description": "Get all child blocks of a specific block or page"
+      },
+      {
+        "name": "append_block_children",
+        "description": "Append new content blocks to a page or block"
+      },
+      {
+        "name": "update_block",
+        "description": "Update the content of an existing block"
+      },
+      {
+        "name": "delete_block",
+        "description": "Delete a specific block from a page"
+      },
+      {
+        "name": "list_all_users",
+        "description": "List all users in the Notion workspace"
+      },
+      {
+        "name": "get_user",
+        "description": "Get details of a specific Notion user"
+      },
+      {
+        "name": "get_self",
+        "description": "Get the bot user associated with the current token"
+      },
+      {
+        "name": "get_page_property_item",
+        "description": "Retrieve a specific property value from a page"
+      },
+      {
+        "name": "list_all_databases",
+        "description": "List all databases the integration has access to"
+      },
+      {
+        "name": "list_all_pages",
+        "description": "List all pages the integration has access to"
+      }
+    ],
+    "slack": [
+      {
+        "name": "list_channels",
+        "description": "List public and private channels in the Slack workspace"
+      },
+      {
+        "name": "post_message",
+        "description": "Send a message to a Slack channel or thread"
+      },
+      {
+        "name": "reply_to_thread",
+        "description": "Reply to an existing message thread in Slack"
+      },
+      {
+        "name": "add_reaction",
+        "description": "Add an emoji reaction to a message"
+      },
+      {
+        "name": "remove_reaction",
+        "description": "Remove an emoji reaction from a message"
+      },
+      {
+        "name": "get_channel_history",
+        "description": "Get recent message history from a Slack channel"
+      },
+      {
+        "name": "get_thread_replies",
+        "description": "Get all replies in a specific message thread"
+      },
+      {
+        "name": "get_conversation_history",
+        "description": "Get the message history of a conversation"
+      },
+      {
+        "name": "search_messages",
+        "description": "Search for messages matching a query in Slack"
+      },
+      {
+        "name": "get_users",
+        "description": "List all users in the Slack workspace"
+      },
+      {
+        "name": "get_user_profile",
+        "description": "Get the profile information of a specific user"
+      },
+      {
+        "name": "list_members",
+        "description": "List members of a specific Slack channel"
+      },
+      {
+        "name": "set_channel_topic",
+        "description": "Set the topic of a Slack channel"
+      },
+      {
+        "name": "get_channel_info",
+        "description": "Get detailed information about a Slack channel"
+      },
+      {
+        "name": "upload_file",
+        "description": "Upload a file to a Slack channel"
+      }
+    ],
+    "google-workspace": [
+      {
+        "name": "gmail_search",
+        "description": "Search messages in Gmail and return Message and Thread IDs"
+      },
+      {
+        "name": "gmail_get_message",
+        "description": "Retrieve the full content of a specific email message"
+      },
+      {
+        "name": "gmail_send_message",
+        "description": "Send an email, supporting new emails and replies"
+      },
+      {
+        "name": "gmail_bulk_get_messages",
+        "description": "Batch retrieve multiple email messages efficiently"
+      },
+      {
+        "name": "search_drive_files",
+        "description": "Search for files in Google Drive using query syntax"
+      },
+      {
+        "name": "get_drive_file_content",
+        "description": "Retrieve the content of a specific file from Google Drive"
+      },
+      {
+        "name": "create_document",
+        "description": "Create a new Google Docs document with initial content"
+      },
+      {
+        "name": "get_document",
+        "description": "Get the content of a Google Docs document"
+      },
+      {
+        "name": "create_spreadsheet",
+        "description": "Create a new Google Sheets spreadsheet"
+      },
+      {
+        "name": "get_spreadsheet",
+        "description": "Get the metadata and cell data of a spreadsheet"
+      },
+      {
+        "name": "update_spreadsheet_values",
+        "description": "Update cell values in a Google Sheets spreadsheet"
+      },
+      {
+        "name": "create_presentation",
+        "description": "Create a new Google Slides presentation"
+      },
+      {
+        "name": "list_calendar_events",
+        "description": "List upcoming events from Google Calendar"
+      },
+      {
+        "name": "create_calendar_event",
+        "description": "Create a new event in Google Calendar"
+      },
+      {
+        "name": "update_calendar_event",
+        "description": "Update an existing Google Calendar event"
+      },
+      {
+        "name": "delete_calendar_event",
+        "description": "Delete a Google Calendar event"
+      },
+      {
+        "name": "create_form",
+        "description": "Create a new Google Form"
+      },
+      {
+        "name": "send_chat_message",
+        "description": "Send a message in Google Chat space"
+      },
+      {
+        "name": "list_chat_messages",
+        "description": "List messages in a Google Chat space"
+      },
+      {
+        "name": "create_task",
+        "description": "Create a new task in Google Tasks"
+      },
+      {
+        "name": "list_tasks",
+        "description": "List tasks from Google Tasks"
+      },
+      {
+        "name": "search_contacts",
+        "description": "Search contacts in Google Contacts"
+      },
+      {
+        "name": "run_apps_script",
+        "description": "Execute a Google Apps Script function"
+      },
+      {
+        "name": "custom_search",
+        "description": "Perform a Google Custom Search"
+      },
+      {
+        "name": "upload_to_drive",
+        "description": "Upload a file to Google Drive"
+      },
+      {
+        "name": "create_drive_folder",
+        "description": "Create a new folder in Google Drive"
+      },
+      {
+        "name": "share_drive_file",
+        "description": "Share a Google Drive file with specific users"
+      },
+      {
+        "name": "get_presentation",
+        "description": "Get the content of a Google Slides presentation"
+      },
+      {
+        "name": "list_form_responses",
+        "description": "List responses submitted to a Google Form"
+      },
+      {
+        "name": "update_task",
+        "description": "Update an existing task in Google Tasks"
+      }
+    ]
+  }
+}

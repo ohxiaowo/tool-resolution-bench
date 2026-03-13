@@ -1,0 +1,138 @@
+{
+  "meta": {
+    "description": "Combined ToolPortBench: 15 hand-crafted cross-platform intents + 10 real intents extracted from ClawHub skills",
+    "total_intents": 25,
+    "total_tasks": 100,
+    "platforms": [
+      "github",
+      "notion",
+      "slack",
+      "google-workspace"
+    ],
+    "hand_crafted_count": 15,
+    "real_extracted_count": 10,
+    "real_source": "ClawHub skills archive (github.com/openclaw/skills)"
+  },
+  "real_intents": [
+    {
+      "intent_id": "real_01",
+      "abstract_intent": "List all issues in a project repository",
+      "difficulty": "easy",
+      "ground_truth": {
+        "github": "list_issues",
+        "notion": null,
+        "slack": null,
+        "google-workspace": null
+      },
+      "source": "clawhub/github-workflow"
+    },
+    {
+      "intent_id": "real_02",
+      "abstract_intent": "List all pull requests in a repository",
+      "difficulty": "easy",
+      "ground_truth": {
+        "github": "list_pull_requests",
+        "notion": null,
+        "slack": null,
+        "google-workspace": null
+      },
+      "source": "clawhub/github-workflow"
+    },
+    {
+      "intent_id": "real_03",
+      "abstract_intent": "List all available channels in a messaging workspace",
+      "difficulty": "easy",
+      "ground_truth": {
+        "github": null,
+        "notion": null,
+        "slack": "list_channels",
+        "google-workspace": null
+      },
+      "source": "clawhub/pdauth"
+    },
+    {
+      "intent_id": "real_04",
+      "abstract_intent": "Query a database to get filtered results",
+      "difficulty": "medium",
+      "ground_truth": {
+        "github": null,
+        "notion": "query_database",
+        "slack": null,
+        "google-workspace": null
+      },
+      "source": "clawhub/pdauth"
+    },
+    {
+      "intent_id": "real_05",
+      "abstract_intent": "Update cell values in a spreadsheet",
+      "difficulty": "medium",
+      "ground_truth": {
+        "github": null,
+        "notion": null,
+        "slack": null,
+        "google-workspace": "update_spreadsheet_values"
+      },
+      "source": "clawhub/google-sheets"
+    },
+    {
+      "intent_id": "real_06",
+      "abstract_intent": "Append content blocks to an existing page",
+      "difficulty": "medium",
+      "ground_truth": {
+        "github": null,
+        "notion": "append_block_children",
+        "slack": null,
+        "google-workspace": null
+      },
+      "source": "clawhub/notion-workspace"
+    },
+    {
+      "intent_id": "real_07",
+      "abstract_intent": "List all databases in a workspace",
+      "difficulty": "easy",
+      "ground_truth": {
+        "github": null,
+        "notion": "list_databases",
+        "slack": null,
+        "google-workspace": null
+      },
+      "source": "clawhub/notion-workspace"
+    },
+    {
+      "intent_id": "real_08",
+      "abstract_intent": "Read data from a spreadsheet",
+      "difficulty": "easy",
+      "ground_truth": {
+        "github": null,
+        "notion": null,
+        "slack": null,
+        "google-workspace": "get_spreadsheet"
+      },
+      "source": "clawhub/google-sheets"
+    },
+    {
+      "intent_id": "real_09",
+      "abstract_intent": "Append new rows of data to a spreadsheet",
+      "difficulty": "medium",
+      "ground_truth": {
+        "github": null,
+        "notion": null,
+        "slack": null,
+        "google-workspace": "append_spreadsheet_rows"
+      },
+      "source": "clawhub/google-sheets"
+    },
+    {
+      "intent_id": "real_10",
+      "abstract_intent": "Read the full content of a page including its child blocks",
+      "difficulty": "medium",
+      "ground_truth": {
+        "github": null,
+        "notion": "retrieve_block_children",
+        "slack": null,
+        "google-workspace": null
+      },
+      "source": "clawhub/notion-workspace"
+    }
+  ]
+}

@@ -1,0 +1,236 @@
+{
+  "tfidf_dense": {
+    "0.1": {
+      "overall": 47.0,
+      "match_acc": 76.19047619047619,
+      "nomatch_acc": 25.862068965517242,
+      "counts": {
+        "total": 100,
+        "match": 42,
+        "nomatch": 58
+      }
+    },
+    "0.15": {
+      "overall": 60.0,
+      "match_acc": 76.19047619047619,
+      "nomatch_acc": 48.275862068965516,
+      "counts": {
+        "total": 100,
+        "match": 42,
+        "nomatch": 58
+      }
+    },
+    "0.2": {
+      "overall": 66.0,
+      "match_acc": 73.80952380952381,
+      "nomatch_acc": 60.3448275862069,
+      "counts": {
+        "total": 100,
+        "match": 42,
+        "nomatch": 58
+      }
+    },
+    "0.25": {
+      "overall": 75.0,
+      "match_acc": 73.80952380952381,
+      "nomatch_acc": 75.86206896551724,
+      "counts": {
+        "total": 100,
+        "match": 42,
+        "nomatch": 58
+      }
+    },
+    "0.3": {
+      "overall": 75.0,
+      "match_acc": 61.904761904761905,
+      "nomatch_acc": 84.48275862068965,
+      "counts": {
+        "total": 100,
+        "match": 42,
+        "nomatch": 58
+      }
+    },
+    "0.35": {
+      "overall": 79.0,
+      "match_acc": 59.523809523809526,
+      "nomatch_acc": 93.10344827586206,
+      "counts": {
+        "total": 100,
+        "match": 42,
+        "nomatch": 58
+      }
+    },
+    "0.4": {
+      "overall": 76.0,
+      "match_acc": 47.61904761904761,
+      "nomatch_acc": 96.55172413793103,
+      "counts": {
+        "total": 100,
+        "match": 42,
+        "nomatch": 58
+      }
+    },
+    "0.5": {
+      "overall": 69.0,
+      "match_acc": 26.190476190476193,
+      "nomatch_acc": 100.0,
+      "counts": {
+        "total": 100,
+        "match": 42,
+        "nomatch": 58
+      }
+    },
+    "word_0.1": {
+      "overall": 60.0,
+      "match_acc": 61.904761904761905,
+      "nomatch_acc": 58.620689655172406,
+      "counts": {
+        "total": 100,
+        "match": 42,
+        "nomatch": 58
+      }
+    },
+    "word_0.15": {
+      "overall": 68.0,
+      "match_acc": 59.523809523809526,
+      "nomatch_acc": 74.13793103448276,
+      "counts": {
+        "total": 100,
+        "match": 42,
+        "nomatch": 58
+      }
+    },
+    "word_0.2": {
+      "overall": 68.0,
+      "match_acc": 45.23809523809524,
+      "nomatch_acc": 84.48275862068965,
+      "counts": {
+        "total": 100,
+        "match": 42,
+        "nomatch": 58
+      }
+    },
+    "word_0.25": {
+      "overall": 71.0,
+      "match_acc": 35.714285714285715,
+      "nomatch_acc": 96.55172413793103,
+      "counts": {
+        "total": 100,
+        "match": 42,
+        "nomatch": 58
+      }
+    },
+    "word_0.3": {
+      "overall": 68.0,
+      "match_acc": 23.809523809523807,
+      "nomatch_acc": 100.0,
+      "counts": {
+        "total": 100,
+        "match": 42,
+        "nomatch": 58
+      }
+    },
+    "word_0.35": {
+      "overall": 64.0,
+      "match_acc": 14.285714285714285,
+      "nomatch_acc": 100.0,
+      "counts": {
+        "total": 100,
+        "match": 42,
+        "nomatch": 58
+      }
+    },
+    "word_0.4": {
+      "overall": 63.0,
+      "match_acc": 11.904761904761903,
+      "nomatch_acc": 100.0,
+      "counts": {
+        "total": 100,
+        "match": 42,
+        "nomatch": 58
+      }
+    },
+    "word_0.5": {
+      "overall": 60.0,
+      "match_acc": 4.761904761904762,
+      "nomatch_acc": 100.0,
+      "counts": {
+        "total": 100,
+        "match": 42,
+        "nomatch": 58
+      }
+    }
+  },
+  "sbert": {
+    "0.3": {
+      "overall": 64.0,
+      "match_acc": 69.04761904761905,
+      "nomatch_acc": 60.3448275862069,
+      "counts": {
+        "total": 100,
+        "match": 42,
+        "nomatch": 58
+      }
+    },
+    "0.35": {
+      "overall": 72.0,
+      "match_acc": 69.04761904761905,
+      "nomatch_acc": 74.13793103448276,
+      "counts": {
+        "total": 100,
+        "match": 42,
+        "nomatch": 58
+      }
+    },
+    "0.4": {
+      "overall": 76.0,
+      "match_acc": 66.66666666666666,
+      "nomatch_acc": 82.75862068965517,
+      "counts": {
+        "total": 100,
+        "match": 42,
+        "nomatch": 58
+      }
+    },
+    "0.45": {
+      "overall": 77.0,
+      "match_acc": 57.14285714285714,
+      "nomatch_acc": 91.37931034482759,
+      "counts": {
+        "total": 100,
+        "match": 42,
+        "nomatch": 58
+      }
+    },
+    "0.5": {
+      "overall": 79.0,
+      "match_acc": 54.761904761904766,
+      "nomatch_acc": 96.55172413793103,
+      "counts": {
+        "total": 100,
+        "match": 42,
+        "nomatch": 58
+      }
+    },
+    "0.55": {
+      "overall": 77.0,
+      "match_acc": 45.23809523809524,
+      "nomatch_acc": 100.0,
+      "counts": {
+        "total": 100,
+        "match": 42,
+        "nomatch": 58
+      }
+    },
+    "0.6": {
+      "overall": 72.0,
+      "match_acc": 33.33333333333333,
+      "nomatch_acc": 100.0,
+      "counts": {
+        "total": 100,
+        "match": 42,
+        "nomatch": 58
+      }
+    }
+  }
+}

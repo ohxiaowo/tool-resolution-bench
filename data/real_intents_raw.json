@@ -1,0 +1,623 @@
+{
+  "meta": {
+    "source": "Extracted from 4 real ClawHub skills",
+    "total_intents": 19,
+    "platforms": [
+      "github",
+      "notion",
+      "slack",
+      "google-workspace"
+    ]
+  },
+  "intents": [
+    {
+      "intent_id": "real_intent_01",
+      "abstract_intent": "Create a new issue in a GitHub repository to track bugs or tasks",
+      "source_skill": "github-workflow",
+      "source_tool_ref": "create_issue",
+      "difficulty": "easy",
+      "ground_truth": {
+        "github": "create_issue",
+        "notion": null,
+        "slack": null,
+        "google-workspace": null
+      }
+    },
+    {
+      "intent_id": "real_intent_02",
+      "abstract_intent": "List all issues in a GitHub repository",
+      "source_skill": "github-workflow",
+      "source_tool_ref": "list_issues",
+      "difficulty": "easy",
+      "ground_truth": {
+        "github": "list_issues",
+        "notion": null,
+        "slack": null,
+        "google-workspace": null
+      }
+    },
+    {
+      "intent_id": "real_intent_03",
+      "abstract_intent": "Update an existing issue (change state, labels, assignees)",
+      "source_skill": "github-workflow",
+      "source_tool_ref": "update_issue",
+      "difficulty": "medium",
+      "ground_truth": {
+        "github": "update_issue",
+        "notion": null,
+        "slack": null,
+        "google-workspace": null
+      }
+    },
+    {
+      "intent_id": "real_intent_04",
+      "abstract_intent": "Create a new pull request to propose changes",
+      "source_skill": "github-workflow",
+      "source_tool_ref": "create_pull",
+      "difficulty": "easy",
+      "ground_truth": {
+        "github": "create_pull_request",
+        "notion": null,
+        "slack": null,
+        "google-workspace": null
+      }
+    },
+    {
+      "intent_id": "real_intent_05",
+      "abstract_intent": "List all pull requests in a repository",
+      "source_skill": "github-workflow",
+      "source_tool_ref": "list_pulls",
+      "difficulty": "easy",
+      "ground_truth": {
+        "github": "list_pull_requests",
+        "notion": null,
+        "slack": null,
+        "google-workspace": null
+      }
+    },
+    {
+      "intent_id": "real_intent_06",
+      "abstract_intent": "Send a message to a Slack channel",
+      "source_skill": "pdauth",
+      "source_tool_ref": "send_message",
+      "difficulty": "easy",
+      "ground_truth": {
+        "github": null,
+        "notion": null,
+        "slack": "post_message",
+        "google-workspace": null
+      }
+    },
+    {
+      "intent_id": "real_intent_07",
+      "abstract_intent": "List all available Slack channels",
+      "source_skill": "pdauth",
+      "source_tool_ref": "list_channels",
+      "difficulty": "easy",
+      "ground_truth": {
+        "github": null,
+        "notion": null,
+        "slack": "list_channels",
+        "google-workspace": null
+      }
+    },
+    {
+      "intent_id": "real_intent_08",
+      "abstract_intent": "Create a new page in Notion",
+      "source_skill": "pdauth",
+      "source_tool_ref": "create_page",
+      "difficulty": "easy",
+      "ground_truth": {
+        "github": null,
+        "notion": "create_page",
+        "slack": null,
+        "google-workspace": null
+      }
+    },
+    {
+      "intent_id": "real_intent_09",
+      "abstract_intent": "Query a Notion database to get filtered results",
+      "source_skill": "pdauth",
+      "source_tool_ref": "query_database",
+      "difficulty": "easy",
+      "ground_truth": {
+        "github": null,
+        "notion": "query_database",
+        "slack": null,
+        "google-workspace": null
+      }
+    },
+    {
+      "intent_id": "real_intent_10",
+      "abstract_intent": "Search for pages in Notion workspace",
+      "source_skill": "notion-workspace",
+      "source_tool_ref": "search",
+      "difficulty": "easy",
+      "ground_truth": {
+        "github": null,
+        "notion": "search",
+        "slack": null,
+        "google-workspace": null
+      }
+    },
+    {
+      "intent_id": "real_intent_11",
+      "abstract_intent": "Create a new page in a Notion database",
+      "source_skill": "notion-workspace",
+      "source_tool_ref": "create_page",
+      "difficulty": "easy",
+      "ground_truth": {
+        "github": null,
+        "notion": "create_page",
+        "slack": null,
+        "google-workspace": null
+      }
+    },
+    {
+      "intent_id": "real_intent_12",
+      "abstract_intent": "Append content blocks to an existing Notion page",
+      "source_skill": "notion-workspace",
+      "source_tool_ref": "append_blocks",
+      "difficulty": "medium",
+      "ground_truth": {
+        "github": null,
+        "notion": "append_block_children",
+        "slack": null,
+        "google-workspace": null
+      }
+    },
+    {
+      "intent_id": "real_intent_13",
+      "abstract_intent": "List all databases in Notion workspace",
+      "source_skill": "notion-workspace",
+      "source_tool_ref": "list_databases",
+      "difficulty": "easy",
+      "ground_truth": {
+        "github": null,
+        "notion": "list_databases",
+        "slack": null,
+        "google-workspace": null
+      }
+    },
+    {
+      "intent_id": "real_intent_14",
+      "abstract_intent": "Read data from a Google Spreadsheet",
+      "source_skill": "google-sheets",
+      "source_tool_ref": "get_spreadsheet",
+      "difficulty": "easy",
+      "ground_truth": {
+        "github": null,
+        "notion": null,
+        "slack": null,
+        "google-workspace": "get_spreadsheet"
+      }
+    },
+    {
+      "intent_id": "real_intent_15",
+      "abstract_intent": "Update values in a Google Spreadsheet",
+      "source_skill": "google-sheets",
+      "source_tool_ref": "update_spreadsheet_values",
+      "difficulty": "medium",
+      "ground_truth": {
+        "github": null,
+        "notion": null,
+        "slack": null,
+        "google-workspace": "update_spreadsheet_values"
+      }
+    },
+    {
+      "intent_id": "real_intent_16",
+      "abstract_intent": "Append new rows of data to a Google Spreadsheet",
+      "source_skill": "google-sheets",
+      "source_tool_ref": "append_spreadsheet_rows",
+      "difficulty": "medium",
+      "ground_truth": {
+        "github": null,
+        "notion": null,
+        "slack": null,
+        "google-workspace": "append_spreadsheet_rows"
+      }
+    },
+    {
+      "intent_id": "real_intent_17",
+      "abstract_intent": "Get details about a GitHub repository",
+      "source_skill": "github-workflow",
+      "source_tool_ref": "get_repo",
+      "difficulty": "easy",
+      "ground_truth": {
+        "github": "get_file_contents",
+        "notion": null,
+        "slack": null,
+        "google-workspace": null
+      }
+    },
+    {
+      "intent_id": "real_intent_18",
+      "abstract_intent": "List all repositories for the current user",
+      "source_skill": "github-workflow",
+      "source_tool_ref": "list_repos",
+      "difficulty": "easy",
+      "ground_truth": {
+        "github": "search_repositories",
+        "notion": null,
+        "slack": null,
+        "google-workspace": null
+      }
+    },
+    {
+      "intent_id": "real_intent_20",
+      "abstract_intent": "Read the content of a Notion page including its blocks",
+      "source_skill": "notion-workspace",
+      "source_tool_ref": "read_page_content",
+      "difficulty": "easy",
+      "ground_truth": {
+        "github": null,
+        "notion": "get_page",
+        "slack": null,
+        "google-workspace": null
+      }
+    }
+  ],
+  "platform_registries": {
+    "github": [
+      {
+        "name": "create_issue",
+        "description": "Create a new issue in a GitHub repository"
+      },
+      {
+        "name": "get_issue",
+        "description": "Get details of a specific issue"
+      },
+      {
+        "name": "list_issues",
+        "description": "List issues in a repository"
+      },
+      {
+        "name": "update_issue",
+        "description": "Update an existing issue"
+      },
+      {
+        "name": "add_issue_comment",
+        "description": "Add a comment to an issue"
+      },
+      {
+        "name": "search_repositories",
+        "description": "Search for repositories"
+      },
+      {
+        "name": "create_repository",
+        "description": "Create a new repository"
+      },
+      {
+        "name": "get_file_contents",
+        "description": "Get contents of a file in a repo"
+      },
+      {
+        "name": "push_files",
+        "description": "Push files to a repository"
+      },
+      {
+        "name": "create_or_update_file",
+        "description": "Create or update a file"
+      },
+      {
+        "name": "create_branch",
+        "description": "Create a new branch"
+      },
+      {
+        "name": "list_branches",
+        "description": "List branches in a repository"
+      },
+      {
+        "name": "create_pull_request",
+        "description": "Create a pull request"
+      },
+      {
+        "name": "get_pull_request",
+        "description": "Get pull request details"
+      },
+      {
+        "name": "list_pull_requests",
+        "description": "List pull requests"
+      },
+      {
+        "name": "merge_pull_request",
+        "description": "Merge a pull request"
+      },
+      {
+        "name": "list_commits",
+        "description": "List commits in a repository"
+      },
+      {
+        "name": "search_code",
+        "description": "Search code in repositories"
+      },
+      {
+        "name": "fork_repository",
+        "description": "Fork a repository"
+      },
+      {
+        "name": "create_release",
+        "description": "Create a release"
+      },
+      {
+        "name": "list_releases",
+        "description": "List releases"
+      }
+    ],
+    "notion": [
+      {
+        "name": "create_page",
+        "description": "Create a new page"
+      },
+      {
+        "name": "get_page",
+        "description": "Get page details"
+      },
+      {
+        "name": "update_page",
+        "description": "Update a page"
+      },
+      {
+        "name": "archive_page",
+        "description": "Archive a page"
+      },
+      {
+        "name": "search",
+        "description": "Search across workspace"
+      },
+      {
+        "name": "list_databases",
+        "description": "List all databases"
+      },
+      {
+        "name": "create_database",
+        "description": "Create a database"
+      },
+      {
+        "name": "query_database",
+        "description": "Query a database"
+      },
+      {
+        "name": "get_database",
+        "description": "Get database details"
+      },
+      {
+        "name": "create_comment",
+        "description": "Create a comment"
+      },
+      {
+        "name": "list_comments",
+        "description": "List comments"
+      },
+      {
+        "name": "get_block",
+        "description": "Get a block"
+      },
+      {
+        "name": "update_block",
+        "description": "Update a block"
+      },
+      {
+        "name": "delete_block",
+        "description": "Delete a block"
+      },
+      {
+        "name": "append_block_children",
+        "description": "Append children to a block"
+      },
+      {
+        "name": "retrieve_block_children",
+        "description": "Get block children"
+      },
+      {
+        "name": "list_users",
+        "description": "List users"
+      },
+      {
+        "name": "get_user",
+        "description": "Get user details"
+      },
+      {
+        "name": "get_self",
+        "description": "Get current user"
+      },
+      {
+        "name": "create_database_item",
+        "description": "Create database item"
+      },
+      {
+        "name": "update_database_item",
+        "description": "Update database item"
+      },
+      {
+        "name": "get_page_property",
+        "description": "Get page property"
+      }
+    ],
+    "slack": [
+      {
+        "name": "post_message",
+        "description": "Post a message to a channel"
+      },
+      {
+        "name": "reply_to_thread",
+        "description": "Reply in a thread"
+      },
+      {
+        "name": "get_channel_history",
+        "description": "Get channel history"
+      },
+      {
+        "name": "get_thread_replies",
+        "description": "Get thread replies"
+      },
+      {
+        "name": "search_messages",
+        "description": "Search messages"
+      },
+      {
+        "name": "list_channels",
+        "description": "List channels"
+      },
+      {
+        "name": "get_channel_info",
+        "description": "Get channel info"
+      },
+      {
+        "name": "add_reaction",
+        "description": "Add reaction to message"
+      },
+      {
+        "name": "get_users",
+        "description": "Get users"
+      },
+      {
+        "name": "get_user_profile",
+        "description": "Get user profile"
+      },
+      {
+        "name": "upload_file",
+        "description": "Upload a file"
+      },
+      {
+        "name": "update_message",
+        "description": "Update a message"
+      },
+      {
+        "name": "delete_message",
+        "description": "Delete a message"
+      },
+      {
+        "name": "set_channel_topic",
+        "description": "Set channel topic"
+      },
+      {
+        "name": "create_channel",
+        "description": "Create a channel"
+      }
+    ],
+    "google-workspace": [
+      {
+        "name": "create_document",
+        "description": "Create a Google Doc"
+      },
+      {
+        "name": "get_document",
+        "description": "Get document details"
+      },
+      {
+        "name": "search_drive",
+        "description": "Search Google Drive"
+      },
+      {
+        "name": "list_drive_files",
+        "description": "List Drive files"
+      },
+      {
+        "name": "get_drive_file_content",
+        "description": "Get file content"
+      },
+      {
+        "name": "upload_drive_file",
+        "description": "Upload file to Drive"
+      },
+      {
+        "name": "create_folder",
+        "description": "Create a folder"
+      },
+      {
+        "name": "move_file",
+        "description": "Move a file"
+      },
+      {
+        "name": "copy_file",
+        "description": "Copy a file"
+      },
+      {
+        "name": "delete_file",
+        "description": "Delete a file"
+      },
+      {
+        "name": "share_file",
+        "description": "Share a file"
+      },
+      {
+        "name": "create_spreadsheet",
+        "description": "Create a spreadsheet"
+      },
+      {
+        "name": "get_spreadsheet",
+        "description": "Get spreadsheet data"
+      },
+      {
+        "name": "update_spreadsheet_values",
+        "description": "Update spreadsheet values"
+      },
+      {
+        "name": "append_spreadsheet_rows",
+        "description": "Append rows"
+      },
+      {
+        "name": "create_sheet",
+        "description": "Create a sheet"
+      },
+      {
+        "name": "create_calendar_event",
+        "description": "Create calendar event"
+      },
+      {
+        "name": "list_calendar_events",
+        "description": "List calendar events"
+      },
+      {
+        "name": "update_calendar_event",
+        "description": "Update calendar event"
+      },
+      {
+        "name": "delete_calendar_event",
+        "description": "Delete calendar event"
+      },
+      {
+        "name": "send_email",
+        "description": "Send an email"
+      },
+      {
+        "name": "list_emails",
+        "description": "List emails"
+      },
+      {
+        "name": "get_email",
+        "description": "Get email details"
+      },
+      {
+        "name": "search_emails",
+        "description": "Search emails"
+      },
+      {
+        "name": "create_draft",
+        "description": "Create a draft"
+      },
+      {
+        "name": "create_label",
+        "description": "Create a label"
+      },
+      {
+        "name": "list_contacts",
+        "description": "List contacts"
+      },
+      {
+        "name": "get_contact",
+        "description": "Get contact"
+      },
+      {
+        "name": "create_presentation",
+        "description": "Create presentation"
+      },
+      {
+        "name": "update_presentation",
+        "description": "Update presentation"
+      }
+    ]
+  }
+}
